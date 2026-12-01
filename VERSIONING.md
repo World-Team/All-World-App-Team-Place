@@ -11,6 +11,15 @@ Die App-Versionen werden mit dem Frontend-Repository abgestimmt: [All-World-App-
 5. `Version 0.0.0.0` bis `Version 9.9.9.9`
 6. Danach `Version 0.0.0.0.0` und die fünfstellige Reihe fortsetzen.
 
+## Audit 2026-12-01 – Team-Server
+
+- Team-Server-Main: [9507803](https://github.com/World-Team/All-World-App-Team-Place/commit/9507803037ab4b965b97f735b407efc884acb1f4). Geplanter Server-Smoke [#46557700185](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46557700185) erfolgreich.
+- Upstream-Server-Main: [92217e9](https://github.com/Sami20178/All-World-App/commit/92217e9649f579c30e7cbebb4c0861078520b860); Smoke [#46557636224](https://github.com/Sami20178/All-World-App/actions/runs/46557636224) erfolgreich.
+- `server.js`, `package.json` und `cloudflare-auth/schema.sql` stimmen zwischen Upstream und Team per Blob-SHA überein. `cloudflare-auth/worker.mjs` unterscheidet sich weiterhin (Upstream `403c98c0…`, Team `03a761d5…`); wegen abweichender Auth-/KDF-/Schema-Logik nicht blind überschreiben.
+- Release-/Tag-Abfrage: Team-Server ohne Tags/Releases. Das Upstream-Server-Repository enthält nur die Legacy-Release [All World](https://github.com/Sami20178/All-World-App/releases/tag/All-World) / Tag `All-World`; sie zählt nicht zum neuen Schema und bleibt unverändert.
+- Keine neue App-Version, kein Server-Release und kein Tag erstellt. Nächster gemeinsamer Kandidat bleibt **First Classic 0.0.0.0**. APK/AAB sind App-Artefakte und gehören nicht als Server-Binaries in dieses Repository.
+- Ein Server-Release muss die Serveränderungen beschreiben und auf das passende Frontend-Release verweisen. Die Node.js-API ist durch CI/Smoke geprüft, aber ein produktiver öffentlicher Host und ein vollständiger Live-Browserfluss sind nicht belegt.
+
 ## First Classic 0.0.0.0
 
 - Zweck: erste gemeinsame App-/Server-Versionslinie.
