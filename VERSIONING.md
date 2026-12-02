@@ -11,6 +11,12 @@ Die App-Versionen werden mit dem Frontend-Repository abgestimmt: [All-World-App-
 5. `Version 0.0.0.0` bis `Version 9.9.9.9`
 6. Danach `Version 0.0.0.0.0` und die fünfstellige Reihe fortsetzen.
 
+## Audit 2026-12-02, 19:49 CET – Team-Server
+
+- Aktueller Team-Server-Main vor diesem Dokumentationsnachtrag: [658078a](https://github.com/World-Team/All-World-App-Team-Place/commit/658078a132f3ca3745418fd3852439b5fbd2ddc9). Für diesen docs-only Commit wurde kein neuer Actions-Run zurückgegeben. Die letzten erfolgreichen Node-/API-/HTTPS-OAuth-MCP-Prüfungen #46940009047, #46940009602 und #46940009062 gehören zum vorherigen Code-Commit f522de5.
+- `server.js`, `package.json` und `cloudflare-auth/schema.sql` bleiben per Blob-SHA identisch zum Upstream. `cloudflare-auth/worker.mjs` bleibt abweichend; keine blinde Übernahme.
+- Keine neue Team-Server-Version, kein Tag und kein Release. Gemeinsamer nächster Kandidat **First Classic 0.0.0.0**.
+
 ## Audit 2026-12-02, 19:34 CET – Team-Server
 
 - Team-Server-Main ist [f522de5](https://github.com/World-Team/All-World-App-Team-Place/commit/f522de5e945ab440f02603c040c96a5a01ef62b4); geändert wurde ausschließlich `VERSIONING.md`. Node-Validierung [#46940009047](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46940009047), API-CI [#46940009602](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46940009602) und HTTPS-/OAuth-/MCP-Smoke [#46940009062](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46940009062) waren erfolgreich.
