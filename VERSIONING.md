@@ -11,6 +11,12 @@ Die App-Versionen werden mit dem Frontend-Repository abgestimmt: [All-World-App-
 5. `Version 0.0.0.0` bis `Version 9.9.9.9`
 6. Danach `Version 0.0.0.0.0` und die fünfstellige Reihe fortsetzen.
 
+## Audit 2026-12-02 – Team-Server
+
+- Team-Server-Main [267b047](https://github.com/World-Team/All-World-App-Team-Place/commit/267b0470c2bd725e851a6c57c6fd793aa8db2d90) aktualisierte ausschließlich das Versionsregister. Node-Validierung [#46724468204](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46724468204), API-CI [#46724468138](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46724468138) und geplanter API-/OAuth-/MCP-Smoke [#46794749301](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46794749301) am 02.12. erfolgreich.
+- `server.js`, `package.json` und `cloudflare-auth/schema.sql` stimmen per Blob-SHA mit dem Upstream überein. `cloudflare-auth/worker.mjs` bleibt abweichend; keine blinde Übernahme.
+- Keine Team-Server-Tags oder -Releases. Keine neue App-Version; nächster gemeinsamer Kandidat bleibt **First Classic 0.0.0.0**. APK/AAB gehören zum Frontend/App-Release, nicht als Server-Binary hierher.
+
 ## Audit 2026-12-01 – Team-Server
 
 - Team-Server-Main: [9507803](https://github.com/World-Team/All-World-App-Team-Place/commit/9507803037ab4b965b97f735b407efc884acb1f4). Geplanter Server-Smoke [#46557700185](https://github.com/World-Team/All-World-App-Team-Place/actions/runs/46557700185) erfolgreich.
